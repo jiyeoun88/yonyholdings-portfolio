@@ -35,8 +35,10 @@ function E(s){var t=d.createElement('i');t.textContent=s;return t.innerHTML}
 function open(id,b){var c=window.CASES[id];if(!c)return;last=b;var plain=!c.st&&!c.gal.length;
  var s='<img class="cv'+(plain?' full':'')+'" src="'+c.i+'" alt=""><div class="cs" style="--c:'+c.c+';--b:'+c.g+'"><span class="tag">'+E(c.b)+'</span><h3 id="cst">'+E(c.n)+'</h3><p class="sb">'+E(c.s)+'</p>';
  if(c.st){s+='<ul class="st">'+c.st.map(function(x){return'<li><b><u style="text-decoration:none" data-c="'+x[0]+'">'+x[0]+'</u><i>'+E(x[1])+'</i></b><span>'+E(x[2])+'</span></li>'}).join('')+'</ul><p class="ds">'+E(c.ds)+'</p><h4>이렇게 진행했어요</h4><ul class="pt">'+c.pt.map(function(x){return'<li>'+E(x)+'</li>'}).join('')+'</ul>';
- if(c.ps)s+='<h4>'+(id==='hair-loss'?'대표 참여 블로거':'대표 블로그 3건')+'</h4><ul class="ps">'+c.ps.map(function(x){return'<li><div><b>'+E(x[0])+'</b><span>'+E(x[1])+'</span></div><em>ID ●●●●●●</em></li>'}).join('')+'</ul>'}
- if(c.gal.length)s+='<div class="gal">'+c.gal.map(function(g){return'<img src="'+g+'" alt="'+E(c.n)+' 디자인">'}).join('')+'</div>';
+}
+ if(c.gal.length)s+='<h4>대표 디자인</h4><div class="gal">'+c.gal.map(function(g){return'<a href="'+g+'" target="_blank" rel="noopener"><img src="'+g+'" alt="'+E(c.n)+' 디자인" loading="lazy"></a>'}).join('')+'</div>';
+ if(c.st){if(c.ps)s+='<h4>'+(id==='hair-loss'?'대표 참여 블로거':'대표 블로그 3건')+'</h4><ul class="ps">'+c.ps.map(function(x){return'<li><div><b>'+E(x[0])+'</b><span>'+E(x[1])+'</span></div><em>ID ●●●●●●</em></li>'}).join('')+'</ul>'}
+ 
  var n=[];if(c.ps)n.push('참여자 보호를 위해 블로그 아이디는 가리고, 글 제목은 일부를 가리거나 주제로 표시했습니다.');if(c.ai)n.push('사진은 이해를 돕기 위한 연출 이미지입니다.');
  if(n.length)s+='<p class="nt">'+n.join(' ')+'</p>';ct.innerHTML=s+'</div>';
  m.classList.add('on');m.querySelector('.box').scrollTop=0;d.body.style.overflow='hidden';m.querySelector('.x').focus({preventScroll:true});
