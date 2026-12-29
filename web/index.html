@@ -5,11 +5,11 @@
 <meta property="og:image" content="https://yonyholdings.co.kr/img/og.jpg"><meta property="og:url" content="https://portfolio.yonyholdings.co.kr/web/">
 <link rel="icon" href="https://yonyholdings.co.kr/img/favicon.png">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<link rel="stylesheet" href="/style.css?v=2"></head><body>
+<link rel="stylesheet" href="/style.css?v=3"></head><body>
 <header><div class="wrap"><a class="logo" href="/"><img src="https://yonyholdings.co.kr/img/yh-white.png" alt="">YONY HOLDINGS<small>Portfolio</small></a>
 <div class="hbtn"><a href="https://yonyholdings.co.kr/">회사 홈페이지</a><a class="k" href="https://pf.kakao.com/_cYJNX" target="_blank" rel="noopener">카카오톡 상담</a></div></div></header>
 <section class="page-hero"><div class="wrap"><div class="crumb"><a href="/">포트폴리오</a> › 홈페이지 제작</div>
-<h1>홈페이지 제작 포트폴리오</h1><p>병의원·학회·기업 홈페이지를 직접 기획하고 만든 사례. 카드를 누르면 실제 사이트로 이동해요.</p><div class="tabs"><a href="/fnb/" class="">외식업</a><a href="/med/" class="">병의원</a><a href="/dental/" class="">치과</a><a href="/biz/" class="">공공기관 · 기업</a><a href="/web/" class="on">홈페이지 제작</a></div></div></section>
+<h1>홈페이지 제작 포트폴리오</h1><p>병의원·학회·기업 홈페이지를 직접 기획하고 만든 사례. 카드를 누르면 실제 사이트로 이동해요.</p><div class="tabs"><a href="/fnb/" class="">외식업</a><a href="/med/" class="">병의원</a><a href="/dental/" class="">치과</a><a href="/product/" class="">제품 · 브랜드</a><a href="/biz/" class="">공공기관 · 기업</a><a href="/web/" class="on">홈페이지 제작</a></div></div></section>
 <section class="list"><div class="wrap"><div class="grid"><a class="item" href="https://savingmyteeth.com/" target="_blank" rel="noopener"><div class="th"><img src="https://yonyholdings.co.kr/img/web/ref/savingmyteeth.jpg" alt="삼성플란트치과의원 홈페이지" loading="lazy"></div>
 <div class="bd"><span class="tag" style="color:#2fb894">병의원 · 치과</span><h4>삼성플란트치과의원</h4><p>자기치아 살리기 진료를 앞세운 치과 홈페이지</p><div class="lk" style="color:#2fb894">사이트 보기 ↗</div></div></a>
 <a class="item" href="https://www.urology.or.kr/" target="_blank" rel="noopener"><div class="th"><img src="https://yonyholdings.co.kr/img/web/ref/urology.jpg" alt="대한비뇨의학회 홈페이지" loading="lazy"></div>
@@ -29,7 +29,7 @@
 <div class="lb" id="lb"><button type="button" aria-label="닫기">×</button><figure><img alt=""><figcaption><b></b><span></span></figcaption></figure></div>
 <script>
 const lb=document.getElementById('lb');
-document.querySelectorAll('button.item').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.img;lb.querySelector('b').textContent=b.dataset.title;lb.querySelector('span').textContent=b.dataset.desc;lb.classList.add('on')}));
+document.querySelectorAll('button.item[data-img]').forEach(b=>b.addEventListener('click',()=>{lb.querySelector('img').src=b.dataset.img;lb.querySelector('b').textContent=b.dataset.title;lb.querySelector('span').textContent=b.dataset.desc;lb.classList.add('on')}));
 lb.addEventListener('click',e=>{if(e.target===lb||e.target.tagName==='BUTTON')lb.classList.remove('on')});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('on')});
 </script></body></html>

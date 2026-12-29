@@ -1,0 +1,4 @@
+(function(){var m=document.createElement('div');m.className='cm';m.innerHTML='<div class="box" role="dialog" aria-modal="true"><button type="button" class="x" aria-label="닫기">×</button><div class="ct"></div></div>';document.body.appendChild(m);var last;
+function close(){m.classList.remove('on');document.body.style.overflow='';if(last)last.focus()}
+document.querySelectorAll('button[data-case]').forEach(function(b){b.addEventListener('click',function(){last=b;var c=m.querySelector('.ct');c.innerHTML='';c.appendChild(document.getElementById('case-'+b.dataset.case).content.cloneNode(true));m.classList.add('on');m.querySelector('.box').scrollTop=0;document.body.style.overflow='hidden';m.querySelector('.x').focus()})});
+m.addEventListener('click',function(e){if(e.target===m||e.target.className==='x')close()});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&m.classList.contains('on'))close()})})();
